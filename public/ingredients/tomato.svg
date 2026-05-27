@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Tomato">
+  <rect width="120" height="120" fill="#e8e4dc"/>
+  <circle cx="60" cy="64" r="32" fill="#e85d4a"/>
+  <circle cx="60" cy="60" r="28" fill="#ff6b5c"/>
+  <ellipse cx="52" cy="56" rx="8" ry="6" fill="#ff8a7a" opacity="0.6"/>
+  <path d="M60 28 Q68 24 72 32 L66 38 Q62 32 58 36 Z" fill="#5a9e4a"/>
+  <path d="M56 30 L60 22 L64 30" fill="#4a8a3a"/>
+</svg>

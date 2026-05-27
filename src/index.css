@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap');
+
+:root {
+  --color-white: #ffffff;
+  --color-text: #4d4d4d;
+  --color-text-muted: #999999;
+  --color-accent: #f05a28;
+  --color-surface: #ededed;
+  --color-surface-soft: #f7f7f7;
+  --color-border: #e8e8e8;
+  --color-border-strong: #dcdcdc;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+  --font-grotesk: 'Space Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  /* Desktop: locked viewport; mobile: overridden to scroll */
+  max-height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  html,
+  body,
+  #root {
+    max-height: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+}
+
+body {
+  font-family: var(--font-grotesk);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+}
+
+.ingredient-pill:focus,
+.ingredient-pill:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

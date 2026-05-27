@@ -1,0 +1,97 @@
+[
+  {
+    "id": "potato",
+    "name": "Potato",
+    "tagline": "From Andean highlands to Himalayan plates",
+    "color": "#e8b84a",
+    "glow": "#ffd875",
+    "stops": [
+      { "order": 1, "place": "Andes Mountains, Peru", "lat": -13.1631, "lng": -72.5713, "yearLabel": "8000–5000 BC", "actor": "Indigenous communities", "role": "origin" },
+      { "order": 2, "place": "Spain", "lat": 40.4168, "lng": -3.7038, "yearLabel": "1570s", "actor": "Spanish conquistadors", "role": "transit" },
+      { "order": 3, "place": "Portugal", "lat": 38.7223, "lng": -9.1393, "yearLabel": "Early 17th century", "actor": "Portuguese traders", "role": "transit" },
+      { "order": 4, "place": "Goa, India", "lat": 15.2993, "lng": 74.124, "yearLabel": "Early 17th century", "actor": "Portuguese explorers", "role": "india_arrival" },
+      { "order": 5, "place": "Bengal, India", "lat": 23.8103, "lng": 90.4125, "yearLabel": "Late 18th – early 19th century", "actor": "British East India Company", "role": "adaptation" },
+      { "order": 6, "place": "Himachal Pradesh, India", "lat": 31.1048, "lng": 77.1734, "yearLabel": "19th century", "actor": "British colonial agricultural initiatives", "role": "india_today" }
+    ]
+  },
+  {
+    "id": "okra",
+    "name": "Okra",
+    "tagline": "Africa's pod across oceans to Indian kitchens",
+    "color": "#6bcb77",
+    "glow": "#9effa8",
+    "stops": [
+      { "order": 1, "place": "Ethiopia", "lat": 9.145, "lng": 40.4897, "yearLabel": "Ancient times (12th c. BC)", "actor": "Ancient Egyptian cultivation; believed origin", "role": "origin" },
+      { "order": 2, "place": "Sudan", "lat": 15.5, "lng": 32.5599, "yearLabel": "Ancient times", "actor": "Indigenous communities cultivated okra", "role": "transit" },
+      { "order": 3, "place": "Arabia", "lat": 23.8859, "lng": 45.0792, "yearLabel": "Early Middle Ages", "actor": "Traders spread okra across regions", "role": "transit" },
+      { "order": 4, "place": "Egypt", "lat": 26.8206, "lng": 30.8025, "yearLabel": "Ancient times", "actor": "Documented cultivation in ancient Egypt", "role": "transit" },
+      { "order": 5, "place": "Spain", "lat": 40.4168, "lng": -3.7038, "yearLabel": "1216 AD", "actor": "Introduced to Europe; documented by al-Nabati", "role": "transit" },
+      { "order": 6, "place": "Brazil", "lat": -14.235, "lng": -51.9253, "yearLabel": "1658 AD", "actor": "Portuguese traders brought to the Americas", "role": "transit" },
+      { "order": 7, "place": "Suriname", "lat": 5.8663, "lng": -56.0274, "yearLabel": "1686 AD", "actor": "Dutch colonists cultivated in the Caribbean", "role": "transit" },
+      { "order": 8, "place": "Portugal", "lat": 38.7223, "lng": -9.1393, "yearLabel": "16th century", "actor": "Portuguese traders", "role": "transit" },
+      { "order": 9, "place": "India", "lat": 20.5937, "lng": 78.9629, "yearLabel": "Early 17th century", "actor": "Portuguese traders; widely adapted across India", "role": "india_today" }
+    ]
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "tagline": "Love apple from the Americas to Indian curries",
+    "color": "#e85d4a",
+    "glow": "#ff8a7a",
+    "stops": [
+      { "order": 1, "place": "Andes Region (Peru/Ecuador)", "lat": -9.19, "lng": -75.0152, "yearLabel": "Around 5000 BC", "actor": "Indigenous civilizations (Aztecs and Incas)", "role": "origin" },
+      { "order": 2, "place": "Spain", "lat": 40.4168, "lng": -3.7038, "yearLabel": "16th century (1540s)", "actor": "Spanish conquistadors introduced to Europe", "role": "transit" },
+      { "order": 3, "place": "Portugal", "lat": 38.7223, "lng": -9.1393, "yearLabel": "Early 16th century", "actor": "Portuguese explorers", "role": "transit" },
+      { "order": 4, "place": "Goa, India", "lat": 15.2993, "lng": 74.124, "yearLabel": "Early 16th century", "actor": "Portuguese traders; initially ornamental", "role": "india_arrival" },
+      { "order": 5, "place": "Calcutta, India", "lat": 22.5726, "lng": 88.3639, "yearLabel": "1836 AD", "actor": "Agri-Horticultural Society cultivated \"Love Apple\"", "role": "adaptation" },
+      { "order": 6, "place": "Madras (Chennai), India", "lat": 13.0827, "lng": 80.2707, "yearLabel": "1853 AD", "actor": "AHSI catalogue listed Tomata or Love Apple", "role": "adaptation" },
+      { "order": 7, "place": "Bengal, India", "lat": 23.8103, "lng": 90.4125, "yearLabel": "Late 19th century", "actor": "George Watt noted growing local appreciation in curries", "role": "india_today" }
+    ]
+  },
+  {
+    "id": "chili-pepper",
+    "name": "Chili Pepper",
+    "tagline": "Fire from Central America igniting Indian spice",
+    "color": "#ff3b30",
+    "glow": "#ff6b5c",
+    "stops": [
+      { "order": 1, "place": "Central America", "lat": 15, "lng": -90, "yearLabel": "Ancient times", "actor": "Indigenous peoples cultivated chili peppers", "role": "origin" },
+      { "order": 2, "place": "Spain", "lat": 40.4168, "lng": -3.7038, "yearLabel": "Late 15th century (1492)", "actor": "Christopher Columbus introduced chili to Europe", "role": "transit" },
+      { "order": 3, "place": "Portugal", "lat": 38.7223, "lng": -9.1393, "yearLabel": "Early 16th century (1498)", "actor": "Portuguese traders brought chili to India", "role": "transit" },
+      { "order": 4, "place": "Goa, India", "lat": 15.2993, "lng": 74.124, "yearLabel": "Early 16th century", "actor": "Portuguese; initially used in cooking", "role": "india_arrival" },
+      { "order": 5, "place": "Tamil Nadu, India", "lat": 11.1271, "lng": 78.6569, "yearLabel": "Late 16th century", "actor": "Tamil cooks integrated chili rapidly", "role": "adaptation" },
+      { "order": 6, "place": "Maharashtra (Maratha Empire)", "lat": 19.9633, "lng": 75.5369, "yearLabel": "18th century", "actor": "Marathas popularized chili in military campaigns", "role": "india_today" }
+    ]
+  },
+  {
+    "id": "tamarind",
+    "name": "Tamarind",
+    "tagline": "Africa and Arabia rooted in South Indian flavor",
+    "color": "#c4783a",
+    "glow": "#e8a86a",
+    "stops": [
+      { "order": 1, "place": "Tropical Africa", "lat": -6, "lng": 35, "yearLabel": "Ancient times", "actor": "Indigenous communities cultivated tamarind", "role": "origin" },
+      { "order": 2, "place": "Arabian Peninsula", "lat": 23.8859, "lng": 45.0792, "yearLabel": "Ancient times", "actor": "Arab traders introduced tamarind from Africa", "role": "transit" },
+      { "order": 3, "place": "Southern India", "lat": 10.8505, "lng": 78.6922, "yearLabel": "Several thousand years ago", "actor": "Arab traders; naturalized over centuries", "role": "india_arrival" },
+      { "order": 4, "place": "Madhya Pradesh, India", "lat": 22.9734, "lng": 78.6569, "yearLabel": "Early medieval period", "actor": "Widely cultivated across regions", "role": "adaptation" },
+      { "order": 5, "place": "Tamil Nadu, India", "lat": 11.1271, "lng": 78.6569, "yearLabel": "Ancient to modern times", "actor": "Integral to local cuisine and culture", "role": "adaptation" },
+      { "order": 6, "place": "Karnataka, India", "lat": 15.3173, "lng": 75.7139, "yearLabel": "Ancient to modern times", "actor": "Significant cultivation in regional dishes", "role": "india_today" }
+    ]
+  },
+  {
+    "id": "fenugreek",
+    "name": "Fenugreek",
+    "tagline": "Mediterranean seed woven into India's methi belt",
+    "color": "#c9a227",
+    "glow": "#f0d060",
+    "stops": [
+      { "order": 1, "place": "Mediterranean Region", "lat": 35, "lng": 15, "yearLabel": "Ancient times (3000 BC)", "actor": "Indigenous peoples cultivated fenugreek", "role": "origin" },
+      { "order": 2, "place": "Persia (Iran)", "lat": 32, "lng": 53, "yearLabel": "Ancient times", "actor": "Traders introduced fenugreek via trade routes", "role": "transit" },
+      { "order": 3, "place": "Kashmir, India", "lat": 34.0839, "lng": 74.7973, "yearLabel": "Ancient times", "actor": "Wild growth reported; early cultivation noted", "role": "india_arrival" },
+      { "order": 4, "place": "Punjab, India", "lat": 31.1048, "lng": 77.1734, "yearLabel": "Ancient times", "actor": "Naturalized and cultivated over centuries", "role": "adaptation" },
+      { "order": 5, "place": "Rajasthan, India", "lat": 27.0238, "lng": 74.2176, "yearLabel": "Modern cultivation", "actor": "Major production area today", "role": "adaptation" },
+      { "order": 6, "place": "Gujarat, India", "lat": 22.2587, "lng": 71.1924, "yearLabel": "Modern cultivation", "actor": "Important state for fenugreek production", "role": "adaptation" },
+      { "order": 7, "place": "Madhya Pradesh, India", "lat": 23.4738, "lng": 77.945, "yearLabel": "Modern cultivation", "actor": "Significant contributor to India's fenugreek output", "role": "india_today" }
+    ]
+  }
+]

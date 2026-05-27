@@ -1,0 +1,772 @@
+/* Poster layout — white field, orange accent, left sidebar */
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(300px, 360px) 1fr;
+  min-height: 100vh;
+  max-height: 100vh;
+  background: #ffffff;
+  color: #4d4d4d;
+  overflow: hidden;
+}
+
+/* —— Sidebar —— */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 2rem 2rem 2.75rem;
+  min-height: 0;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar__journey {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sidebar__header {
+  margin-bottom: 2rem;
+}
+
+.sidebar__title {
+  font-family: inherit;
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #4d4d4d;
+  margin: 0 0 0.65rem;
+  letter-spacing: 0.01em;
+}
+
+.sidebar__subtitle {
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #999999;
+  margin: 0;
+  max-width: 15rem;
+}
+
+.sidebar__ingredient {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4d4d4d;
+  margin: 0.5rem 0 1rem;
+  flex-shrink: 0;
+}
+
+.sidebar__footer {
+  margin-top: auto;
+  padding-top: 2rem;
+  flex-shrink: 0;
+}
+
+.sidebar__credit {
+  font-size: 0.65rem;
+  color: #999999;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.app-mobile-footer {
+  display: none;
+}
+
+/* —— Ingredient pills —— */
+.ingredient-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.35rem;
+  margin-bottom: 0.75rem;
+  max-width: 15rem;
+}
+
+.ingredient-pill {
+  border: 1px solid var(--color-border-strong, #dcdcdc);
+  border-radius: var(--radius-full, 999px);
+  padding: 0.35rem 0.75rem;
+  background: var(--color-white, #ffffff);
+  color: var(--color-text-muted, #999999);
+  font-family: inherit;
+  font-size: 0.62rem;
+  font-weight: 400;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    border-color 0.2s,
+    background 0.2s;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ingredient-pill:hover {
+  border-color: #cfcfcf;
+  color: var(--color-text, #4d4d4d);
+}
+
+.ingredient-pill--selected {
+  border-color: var(--color-accent, #f05a28);
+  color: var(--color-accent, #f05a28);
+  font-weight: 500;
+  background: var(--color-white, #ffffff);
+}
+
+.ingredient-pill:focus-visible {
+  border-color: var(--color-accent, #f05a28);
+  color: var(--color-accent, #f05a28);
+}
+
+/* —— Vertical timeline —— */
+.vertical-timeline {
+  flex: 1;
+  min-height: 0;
+}
+
+.vertical-timeline__scroll {
+  height: 100%;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #d0d0d0 transparent;
+}
+
+.vertical-timeline__scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.vertical-timeline__scroll::-webkit-scrollbar-thumb {
+  background: #d0d0d0;
+  border-radius: 3px;
+}
+
+.vertical-timeline__inner {
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.vertical-timeline__rail {
+  position: absolute;
+  left: 4.5rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #b0b0b0;
+}
+
+.vertical-timeline__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.vertical-timeline__item:first-child {
+  margin-top: 0 !important;
+}
+
+.vertical-timeline__entry {
+  display: grid;
+  grid-template-columns: 4.5rem 1.25rem 1fr;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+}
+
+.vertical-timeline__year {
+  font-size: 0.62rem;
+  color: #999999;
+  text-align: right;
+  padding-right: 0.5rem;
+  line-height: 1.3;
+}
+
+.vertical-timeline__entry--active .vertical-timeline__year {
+  color: #f05a28;
+}
+
+.vertical-timeline__tick {
+  width: 100%;
+  height: 1px;
+  background: #b0b0b0;
+  display: block;
+}
+
+.vertical-timeline__entry--active .vertical-timeline__tick {
+  background: #f05a28;
+}
+
+.vertical-timeline__location {
+  font-size: 0.62rem;
+  color: #999999;
+  padding-left: 0.5rem;
+  line-height: 1.3;
+}
+
+.vertical-timeline__entry--active .vertical-timeline__location {
+  color: #f05a28;
+}
+
+.playback-controls {
+  margin-bottom: 1rem;
+}
+
+.playback-controls__btn {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 0.62rem;
+  color: #999999;
+  text-transform: lowercase;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.playback-controls__btn:hover {
+  color: #f05a28;
+}
+
+/* —— Journey context (bottom-right) —— */
+.journey-context {
+  position: absolute;
+  right: 2.75rem;
+  bottom: 2rem;
+  width: min(240px, calc(100% - 3rem));
+  z-index: 6;
+  padding: 0.85rem 1rem;
+  background: var(--color-white, #ffffff);
+  border: 1px solid var(--color-border, #e8e8e8);
+  border-radius: var(--radius-md, 10px);
+  pointer-events: none;
+}
+
+.journey-context__header {
+  margin-bottom: 0.5rem;
+}
+
+.journey-context__food-name {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-text, #4d4d4d);
+  line-height: 1.2;
+  margin-bottom: 0.15rem;
+}
+
+.journey-context__step {
+  font-size: 0.58rem;
+  color: var(--color-text-muted, #999999);
+  letter-spacing: 0.03em;
+  text-transform: lowercase;
+}
+
+.journey-context__progress {
+  height: 3px;
+  margin-bottom: 0.6rem;
+  background: var(--color-border, #e8e8e8);
+  border-radius: var(--radius-full, 999px);
+  overflow: hidden;
+}
+
+.journey-context__progress-fill {
+  height: 100%;
+  background: var(--color-accent, #f05a28);
+  border-radius: inherit;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.journey-context__leg {
+  margin: 0 0 0.65rem;
+  font-size: 0.6rem;
+  line-height: 1.4;
+  color: var(--color-text-muted, #999999);
+}
+
+.journey-context__card {
+  animation: journey-context-in 0.4s ease;
+}
+
+@keyframes journey-context-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.journey-context__role {
+  display: inline-block;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-accent, #f05a28);
+  margin-bottom: 0.35rem;
+}
+
+.journey-context__place {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-text, #4d4d4d);
+}
+
+.journey-context__year {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--color-accent, #f05a28);
+}
+
+.journey-context__actor {
+  margin: 0;
+  font-size: 0.65rem;
+  line-height: 1.45;
+  color: var(--color-text-muted, #999999);
+}
+
+.journey-context__tagline {
+  margin: 0.75rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--color-border, #e8e8e8);
+  font-size: 0.62rem;
+  line-height: 1.45;
+  color: var(--color-text-muted, #999999);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-context__card {
+    animation: none;
+  }
+
+  .journey-context__progress-fill {
+    transition: none;
+  }
+}
+
+/* —— Main stage —— */
+.stage {
+  position: relative;
+  min-height: 0;
+  height: 100vh;
+  max-height: 100vh;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.stage__maps {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  /* Poster placement tokens */
+  --map-hero-size: min(76vmin, 82%);
+  --map-hero-left: 40%;
+  --map-hero-top: 52%;
+  --map-mini-top: 2.75rem;
+  --map-mini-right: 2.75rem;
+  --map-mini-w: 200px;
+  --map-mini-h: 96px;
+}
+
+/* Swappable slots — hero = large center-right globe; mini = top-right */
+.map-slot {
+  position: absolute;
+  overflow: hidden;
+  transition:
+    top 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    right 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    bottom 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    left 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    width 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    height 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Globe hero — large circle, center-right (poster) */
+.map-slot--globe.is-hero {
+  width: var(--map-hero-size);
+  height: var(--map-hero-size);
+  left: var(--map-hero-left);
+  top: var(--map-hero-top);
+  transform: translate(-50%, -50%);
+  right: auto;
+  bottom: auto;
+  z-index: 1;
+}
+
+/* Flat map expanded — smaller, centered so full world is visible */
+.map-slot--flat.is-hero {
+  width: 90%;
+  height: 88%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  right: auto;
+  bottom: auto;
+  z-index: 2;
+}
+
+.map-slot.is-mini {
+  top: var(--map-mini-top);
+  right: var(--map-mini-right);
+  width: var(--map-mini-w);
+  height: var(--map-mini-h);
+  left: auto;
+  bottom: auto;
+  transform: none;
+  z-index: 4;
+  cursor: pointer;
+}
+
+.map-slot.is-mini:hover {
+  outline: none;
+}
+
+.map-slot--flat.is-mini::after,
+.map-slot--globe.is-mini::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Globe fills its slot */
+.d3-globe-wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.d3-globe-wrap .d3-globe-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.d3-globe-wrap--hero .d3-globe-svg,
+.d3-globe-wrap--hero .globe-hit {
+  cursor: grab;
+}
+
+.d3-globe-wrap.is-dragging .d3-globe-svg,
+.d3-globe-wrap.is-dragging .globe-hit {
+  cursor: grabbing;
+}
+
+.d3-globe-wrap--mini .d3-globe-svg {
+  pointer-events: none;
+}
+
+.d3-globe-hint {
+  display: none;
+}
+
+.flat-map {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.flat-map--mini {
+  cursor: pointer;
+}
+
+.flat-map--hero {
+  cursor: grab;
+  background: #ffffff;
+}
+
+.flat-map--hero:active {
+  cursor: grabbing;
+}
+
+.flat-map__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.flat-map__label {
+  font-family: inherit;
+  pointer-events: none;
+  paint-order: stroke fill;
+}
+
+.flat-map__label--mini {
+  font-size: 4px;
+  letter-spacing: 0.02em;
+}
+
+.d3-globe-wrap .arcs,
+.d3-globe-wrap .labels,
+.d3-globe-wrap .stop-label {
+  pointer-events: none;
+}
+
+.map-slot.is-mini .d3-globe-wrap .arcs {
+  pointer-events: none;
+}
+
+/* ============================================================
+   RESPONSIVE — tablet (≤900px)
+   ============================================================ */
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    max-height: none;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+
+  .sidebar {
+    max-height: none;
+    padding: 1.75rem 1.5rem 1.25rem;
+    overflow: visible;
+  }
+
+  .sidebar__header {
+    margin-bottom: 1.25rem;
+  }
+
+  .sidebar__title {
+    font-size: 1.35rem;
+  }
+
+  .sidebar__journey {
+    overflow: visible;
+    flex: none;
+  }
+
+  .vertical-timeline {
+    max-height: 260px;
+  }
+
+  .stage {
+    height: 60vw;
+    min-height: 320px;
+    max-height: 520px;
+    height: clamp(320px, 60vw, 520px);
+  }
+
+  .stage__maps {
+    --map-hero-size: min(90vmin, 94%);
+    --map-hero-left: 50%;
+    --map-hero-top: 52%;
+    --map-mini-top: 1.25rem;
+    --map-mini-right: 1.25rem;
+    --map-mini-w: 140px;
+    --map-mini-h: 68px;
+  }
+
+  /* Context card: full-width strip at bottom on tablet */
+  .journey-context {
+    right: 1.25rem;
+    bottom: 1rem;
+    width: min(220px, calc(100% - 1.5rem));
+  }
+}
+
+/* ============================================================
+   RESPONSIVE — mobile (≤600px)
+   ============================================================ */
+@media (max-width: 600px) {
+  html,
+  body,
+  #root {
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: none;
+    max-width: 100%;
+  }
+
+  .app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .sidebar {
+    padding: 1.25rem 1rem 1rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .sidebar__header {
+    margin-bottom: 1rem;
+  }
+
+  .sidebar__title {
+    font-size: 1.15rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .sidebar__subtitle {
+    font-size: 0.68rem;
+    max-width: none;
+  }
+
+  .sidebar__ingredient {
+    font-size: 0.88rem;
+    margin: 0.4rem 0 0.75rem;
+  }
+
+  .ingredient-selector {
+    max-width: none;
+    gap: 0.3rem 0.28rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .ingredient-pill {
+    font-size: 0.6rem;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .vertical-timeline {
+    max-height: none;
+    padding-bottom: 0.35rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .vertical-timeline__scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 0.2rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .vertical-timeline__inner {
+    padding: 0.15rem 0 0.6rem;
+  }
+
+  .vertical-timeline__rail {
+    left: 0;
+    right: 0;
+    top: 1.18rem;
+    bottom: auto;
+    width: auto;
+    height: 1px;
+  }
+
+  .vertical-timeline__list {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0.55rem;
+    min-width: max-content;
+    padding-right: 0.45rem;
+  }
+
+  .vertical-timeline__item,
+  .vertical-timeline__item:first-child {
+    margin: 0 52px !important;
+  }
+
+  .vertical-timeline__entry {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    justify-items: start;
+    width: auto;
+    min-width: 86px;
+    gap: 0.24rem;
+  }
+
+  .vertical-timeline__year {
+    text-align: left;
+    padding-right: 0;
+  }
+
+  .vertical-timeline__tick {
+    width: 100%;
+  }
+
+  .vertical-timeline__location {
+    padding-left: 0;
+    max-width: 9rem;
+  }
+
+  .stage {
+    height: 580px;
+    min-height: 580px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .stage__maps {
+    --map-hero-size: min(96vmin, 97%);
+    --map-hero-left: 50%;
+    --map-hero-top: 50%;
+    --map-mini-top: 0.75rem;
+    --map-mini-right: 0.75rem;
+    --map-mini-w: 108px;
+    --map-mini-h: 52px;
+  }
+
+  /* Remove context card on mobile */
+  .journey-context {
+    display: none;
+  }
+
+  .sidebar__footer {
+    display: none;
+  }
+
+  .app-mobile-footer {
+    display: block;
+    margin-top: auto;
+    padding: 0 1rem 1rem;
+    text-align: right;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE — very small (≤380px)
+   ============================================================ */
+@media (max-width: 380px) {
+  .sidebar__title {
+    font-size: 1rem;
+  }
+
+  .stage {
+    height: clamp(240px, 90vw, 320px);
+  }
+
+  .stage__maps {
+    --map-mini-w: 88px;
+    --map-mini-h: 44px;
+  }
+
+  .journey-context {
+    display: none;
+  }
+}
