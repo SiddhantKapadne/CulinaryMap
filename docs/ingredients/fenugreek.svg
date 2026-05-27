@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Fenugreek">
+  <rect width="120" height="120" fill="#e8e4dc"/>
+  <ellipse cx="60" cy="72" rx="28" ry="14" fill="#c9a227"/>
+  <ellipse cx="60" cy="68" rx="24" ry="11" fill="#f0d060"/>
+  <circle cx="48" cy="70" r="2.5" fill="#a08018"/>
+  <circle cx="56" cy="66" r="2" fill="#a08018"/>
+  <circle cx="64" cy="72" r="2.5" fill="#a08018"/>
+  <circle cx="72" cy="68" r="2" fill="#a08018"/>
+  <path d="M52 42 Q60 32 68 42 L64 52 Q60 48 56 52 Z" fill="#6a9e50"/>
+  <path d="M58 38 L60 28 L62 38" fill="#5a8e40"/>
+</svg>

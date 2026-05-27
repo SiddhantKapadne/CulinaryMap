@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Tamarind">
+  <rect width="120" height="120" fill="#e8e4dc"/>
+  <path d="M38 75 Q32 50 48 32 Q58 24 68 38 Q82 55 78 82 Q74 95 58 92 Q42 88 38 75 Z" fill="#8b5a2b"/>
+  <path d="M42 72 Q38 52 50 36 Q58 30 66 42 Q78 56 75 78 Q72 88 60 86 Q46 82 42 72 Z" fill="#c4783a"/>
+  <ellipse cx="52" cy="58" rx="4" ry="6" fill="#6b4020" opacity="0.35"/>
+  <ellipse cx="62" cy="65" rx="3" ry="5" fill="#6b4020" opacity="0.3"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Chili pepper">
+  <rect width="120" height="120" fill="#e8e4dc"/>
+  <path d="M58 28 Q62 20 66 28 L64 40 Q70 45 72 58 Q74 78 68 92 Q62 98 56 92 Q50 75 52 55 Q54 42 58 28 Z" fill="#e03020"/>
+  <path d="M60 30 Q63 24 65 30 L63 42 Q68 48 70 60 Q72 75 67 88 Q62 92 58 88 Q54 72 56 56 Q58 44 60 30 Z" fill="#ff3b30"/>
+  <path d="M58 26 L60 18 L62 26" fill="#5a9e4a"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Potato">
+  <rect width="120" height="120" fill="#e8e4dc"/>
+  <ellipse cx="60" cy="62" rx="38" ry="28" fill="#c4a574"/>
+  <ellipse cx="60" cy="58" rx="34" ry="24" fill="#d4b88a"/>
+  <circle cx="48" cy="52" r="3" fill="#9a7b4f" opacity="0.5"/>
+  <circle cx="68" cy="60" r="2.5" fill="#9a7b4f" opacity="0.4"/>
+  <circle cx="55" cy="68" r="2" fill="#9a7b4f" opacity="0.35"/>
+</svg>
