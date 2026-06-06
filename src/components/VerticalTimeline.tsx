@@ -25,7 +25,8 @@ export function VerticalTimeline({
   }, [activeStopIndex, journey.id]);
 
   return (
-    <nav className="vertical-timeline" aria-label="Journey timeline">
+    <nav className="vertical-timeline" aria-label={`${journey.name} timeline`}>
+      <h2 className="vertical-timeline__title">{journey.name}</h2>
       <div className="vertical-timeline__scroll">
         <div className="vertical-timeline__inner">
           <div className="vertical-timeline__rail" aria-hidden />

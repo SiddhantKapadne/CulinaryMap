@@ -198,7 +198,7 @@ export function FlatWorldMap({
           .attr('x', p[0] + (isMini ? 3 : 8))
           .attr('y', p[1] - (isMini ? 3 : 6))
           .attr('fill', isActive ? theme.pathGradientEnd : theme.textDark)
-          .attr('font-size', isMini ? 4 : isActive ? 10 : 8)
+          .attr('font-size', 4)
           .attr('font-weight', isActive ? 600 : 400)
           .text(isMini ? d.place.split(',')[0] : d.place);
       }
